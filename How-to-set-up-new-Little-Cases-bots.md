@@ -39,6 +39,16 @@ To make a new Little Cases bot:
     - Automated deletion at six months.
 
 1. Set up twitter and masto keys:
-    - XXX
+    - For Mastodon:
+        - Sign into your Mastodon account.
+        - Click **Preferences**.
+        - From the list of options on the left, choose **Development**. 
+        - Then click the **New** button.
+        - Give your application a name. 
+        - Choose the scope of your application(make sure your new app has Write permission).
+        - At the bottom of the page, click the **Submit** button
+        - You will be directed back to the **Your applications** page, but now you should see your application name. Click it. 
+        - There are three tokens in your application's page. Copy the access token. 
+        - Update the access token field of the Masto channel.
 
 1. Have curators create accounts. Once done, add them to the channels as a curator.
