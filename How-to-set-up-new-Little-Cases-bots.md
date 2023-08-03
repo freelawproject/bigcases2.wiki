@@ -38,17 +38,29 @@ To make a new Little Cases bot:
     - Do obvious things
     - Automated deletion at six months.
 
+1. Make the bots follow the FLP account on Twitter/Mastodon.
+
 1. Set up twitter and masto keys:
     - For Mastodon:
         - Sign into your Mastodon account.
         - Click **Preferences**.
         - From the list of options on the left, choose **Development**. 
         - Then click the **New** button.
-        - Give your application a name. 
-        - Choose the scope of your application(make sure your new app has Write permission).
+        - Give your application a name (this name doesn't matter). 
+        - Choose the scope of your application(make sure your new app has full Write permission).
         - At the bottom of the page, click the **Submit** button
         - You will be directed back to the **Your applications** page, but now you should see your application name. Click it. 
         - There are three tokens in your application's page. Copy the access token. 
-        - Update the access token field of the Masto channel.
+        - Update the access token field of the Masto channel (the secret token should be blank)
+    - For Twitter:
+        - Log in to your bot's Twitter account.
+        - On the server or your local machine, set the consumer key and secret from the @freelawproject account in your .env file (either location works).
+        - Run the script using the following command:
+
+                docker exec -it bc2-django python /opt/bigcases2/scripts/get-twitter-keys.py
+
+        - Click on the link that the script produces, then click "Authorize App" (Make sure you are logged in to your bot's Twitter account!).
+        - Copy the code shown on the web browser and paste it into the console running the script and press enter.
+        - Copy the account ID, access token and secret access token to the channel for the bot.
 
 1. Have curators create accounts. Once done, add them to the channels as a curator.
