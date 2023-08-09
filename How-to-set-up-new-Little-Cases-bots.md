@@ -6,9 +6,6 @@ To make a new Little Cases bot:
 
 1. Set things up on bots.law:
     - Make a new group: https://bots.law/admin/channel/group/add/
-    - Add a channel for Masto and another for Twitter
-        - Add correct curators if possible
-        - Use dummy values for any keys that are needed
 
 1. Create new Twitter/Mastodon accounts:
     - Both: use bots+xyz@free.law for your email address
@@ -40,7 +37,7 @@ To make a new Little Cases bot:
 
 1. Make the bots follow the FLP account on Twitter/Mastodon.
 
-1. Set up twitter and masto keys:
+1. Set up twitter and masto keys while creating a channel for Masto and another for Twitter:
     - For Mastodon:
         - Sign into your Mastodon account.
         - Click **Preferences**.
