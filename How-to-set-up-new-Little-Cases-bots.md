@@ -30,6 +30,7 @@ To make a new Little Cases bot:
     - Automation -> @freelawproject
     - Disable direct messages (folks can use other channels to reach us)
     - Disable discoverability
+    - Disable email notifications
 
 1. Set up the Mastodon profile and settings:
     - Do obvious things
