@@ -1,5 +1,10 @@
 Here are some things you might need to do:
 
+## User Tasks
+
+ - Edit/Delete a subscription (Please contact an admin for help)
+ - Pay to sponsor a bot (Please contact an admin for help)
+
 ## Admin Tasks
 
  - [Create a new Little Cases bot][new-bot]
