@@ -36,7 +36,7 @@ To make a new Little Cases bot:
 
 1. Make the bots follow the FLP account on Twitter/Mastodon.
 
-1. Set up twitter and masto keys while creating a channel for Masto and another for Twitter:
+1. Set up twitter, masto, and Bluesky keys:
     - For Mastodon:
         - Sign into your Mastodon account.
         - Click **Preferences**.
@@ -58,5 +58,16 @@ To make a new Little Cases bot:
         - Click on the link that the script produces, then click "Authorize App" (Make sure you are logged in to your bot's Twitter account!).
         - Copy the code shown on the web browser and paste it into the console running the script and press enter.
         - Copy the account ID, access token and secret access token to the channel for the bot.
+
+    - For Bluesky:
+        - Log in to your bot's account.
+        - Click **Settings** on the left side of the screen.
+        - Scroll down to the **Advanced** section.
+        - Click the **App Passwords** option.
+        - Then click the **Add app password** button.
+        - Give your application a name (this name doesn't matter).
+        - Copy the password of your new application.
+        - Paste the password into the access token field of the channel (the secret token should be blank)
+        - Copy your handle without the @ symbol(you can find it on the profile page) and paste it into the account id field.
 
 1. Have curators create accounts. Once done, add them to the channels as a curator.
