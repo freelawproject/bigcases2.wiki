@@ -17,15 +17,15 @@ To access the Threads API, you need a **Facebook Developer Account** and a **Fac
         - **threads_content_publish**: For publishing content on Threads.
     - In the **Settings** tab, set the **Redirect Callback URLs** to `<DJANGO_BASE_URL>/threads_callback` (in prod `https://bots.law/threads_callback`). Do not forget to **press enter** after typing the URL since the text box accepts multiple inputs, otherwise it won't be saved.
 4. **Get the App Credentials**:
-    - In the **Settings > Basic** section of your app, note down the **App ID** and **App Secret**. You’ll need these to fetch the access token for Threads.
+    - In the **Settings > Basic** section of your app, note down the **Threads App ID** and **Threads App secret**. You’ll need these to fetch the access token for Threads.
 
 ### 2. Configure Environment Variables
 
 In the `.env` file, set the following variables:
 
 ```
-THREADS_APP_ID="YOUR_APP_ID"  # Facebook developer app id
-THREADS_APP_SECRET="YOUR_APP_SECRET"  # Facebook developer app secret
+THREADS_APP_ID="YOUR_APP_ID"
+THREADS_APP_SECRET="YOUR_APP_SECRET"
 THREADS_CALLBACK_URL="DJANGO_BASE_URL/threads_callback"  # URL that points to the threads_callback view
 ```
 
