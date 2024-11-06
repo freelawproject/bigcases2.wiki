@@ -32,6 +32,34 @@ THREADS_CALLBACK_URL="DJANGO_BASE_URL/threads_callback"  # URL that points to th
 ### 3. Configure AWS S3 for Image Storage
 
 - Make sure the bots.law S3 bucket allows the actions `s3:PutObject`, `s3:GetObject` and `s3:PutObjectAcl` for the AWS account used.
+- Make sure the bucket also allows the `s3:GetObject` action for everyone.
+- For reference, this policy has the minimum statements required for the integration to work (authenticated user can put objects in the bucket, and everyone can read them)
+```json
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": "arn:aws:iam::<AWS_ACCOUNT_ID>:user/<USER>"
+            },
+            "Action": [
+                "s3:PutObject",
+                "s3:GetObject",
+                "s3:PutObjectAcl"
+            ],
+            "Resource": "arn:aws:s3:::<BUCKET_NAME>/*"
+        },
+        {
+            "Sid": "PublicReadGetObject",
+            "Effect": "Allow",
+            "Principal": "*",
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::<BUCKET_NAME>/*"
+        }
+    ]
+}
+```
 
 ---
 
