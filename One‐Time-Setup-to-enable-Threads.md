@@ -9,7 +9,9 @@ To access the Threads API, you need a **Facebook Developer Account** and a **Fac
     - Go to **My Apps** > **Create App** (or [click here](https://developers.facebook.com/apps/)).
     - Select "Access the Threads API" as the primary use case for this app.
     - Complete the app creation process, providing basic details as prompted.
-3. From your app’s **Dashboard**, go to **Access the Threads API** and:
+3. **Customize access to the Threads API**:
+    - From your app’s **Dashboard**, go to the left navigation bar and select **Uses cases**.
+    - Click the `Customize` button next to the **Access the Threads API** use case.
     - In the **Permissions** tab, enable the following permissions:
         - **threads_basic**: For basic access to Threads.
         - **threads_content_publish**: For publishing content on Threads.
