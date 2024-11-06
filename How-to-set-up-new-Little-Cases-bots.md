@@ -5,7 +5,7 @@ To make a new Little Cases bot:
 1. Set things up on bots.law:
     - Make a new group: https://bots.law/admin/channel/group/add/
 
-1. Create new Twitter/Mastodon accounts:
+1. Create new accounts:
     - Both: use bots+xyz@free.law for your email address
     - Mastodon: Use mastodon.social
     - Twitter: If using Firefox, be sure to turn off Privacy Badger for this.
