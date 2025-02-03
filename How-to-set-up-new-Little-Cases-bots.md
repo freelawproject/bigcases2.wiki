@@ -4,9 +4,10 @@ To make a new Little Cases bot:
 
 1. Set things up on bots.law:
     - Make a new group: https://bots.law/admin/channel/group/add/
+    - Make a new channel for each of the bot's social media accounts: https://bots.law/admin/channel/channel/add/
 
 1. Create new accounts:
-    - Both: use bots+xyz@free.law for your email address
+    - All: use bots+xyz@free.law for your email address
     - Mastodon: Use mastodon.social
     - Twitter: If using Firefox, be sure to turn off Privacy Badger for this.
     - Threads: Make sure the account is public.
@@ -97,7 +98,7 @@ To make a new Little Cases bot:
             - Copy the code and paste it in the command line.
             - Use the information provided by the script to create the new Threads channel.
 
-1. Have curators create accounts. Once done, add them to the channels as a curator.
+1. Have curators [create accounts in bots.law](https://bots.law/register/). Once this is done, add them to the channels as a curator, and make sure the channels are enabled.
 
 [one-time]: https://github.com/freelawproject/bigcases2/wiki/One%E2%80%90Time-Setup-to-enable-Threads
 [threads-account]: https://www.threads.net/settings/account
