@@ -10,6 +10,7 @@ To make a new Little Cases bot:
     - Mastodon: Use mastodon.social
     - Twitter: If using Firefox, be sure to turn off Privacy Badger for this.
     - Threads: Make sure the account is public.
+    - Bluesky: Create a new account with a temporary handle (we'll need to change it later to use our domain, but this will still be reserved so no one else will be able to use it)
 
 1. On the twitter account, set the profile using this template:
 
@@ -34,6 +35,12 @@ To make a new Little Cases bot:
 1. Set up the Mastodon profile and settings:
     - Do obvious things
     - Automated deletion at six months.
+
+1. Set up Bluesky handle with our domain (so its `xyz.bots.law` instead of `xyz.bsky.social`):
+    - Go to **Settings > Account > Handle**.
+    - Click "I have my own domain" button.
+    - Enter the `xyz.bots.law` handle for the bot.
+    - After entering the new handle, follow the instructions to add a new DNS record to our domain.
 
 1. Make the bots follow the FLP account on Twitter/Mastodon.
 
