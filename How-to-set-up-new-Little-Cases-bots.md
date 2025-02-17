@@ -67,9 +67,7 @@ To make a new Little Cases bot:
 
     - For Bluesky:
         - Log in to your bot's account.
-        - Click **Settings** on the left side of the screen.
-        - Scroll down to the **Advanced** section.
-        - Click the **App Passwords** option.
+        - Go to **Settings > Privacy and Security > App Passwords**.
         - Then click the **Add app password** button.
         - Give your application a name (this name doesn't matter).
         - Copy the password of your new application.
