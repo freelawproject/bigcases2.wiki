@@ -13,25 +13,22 @@ To make a new Little Cases bot:
     - Threads: Make sure the account is public.
     - Bluesky: Create a new account with a temporary handle (we'll need to change it later to use our domain, but this will still be reserved so no one else will be able to use it)
 
-1. On the twitter account, set the profile using this template:
-
-    - Bio:
-
-        > Real-time updates on the latest cases in tech. Curated by @xxx. Hosted by @freelawproject.
-        > 
-        > Also at @techcases@mastodon.social 
-
-    - Location: Oakland, CA
-    - Website: https://bots.law/little-cases/xyz/ (you got this when making the group)
-    - Remove the birth date (required for sign up)
-
 1. Go through the Twitter settings:
-    - Add an email address (bots+xyz@free.law)
-    - Set gender to "robot"
-    - Automation -> @freelawproject
-    - Disable direct messages (folks can use other channels to reach us)
-    - Disable discoverability
-    - Disable email notifications
+    - Set up profile:
+        - Bio:
+            > Real-time updates on the latest cases in tech. Curated by @xxx. Hosted by @freelawproject.
+            > 
+            > Also at @techcases@mastodon.social
+        - Location: Oakland, CA
+        - Website: https://bots.law/little-cases/xyz/ (you got this when making the group)
+        - Remove the birth date (required for sign up)
+    - Label account as automated:
+        - Go to **Settings > Your account > Account information > Automation**
+        - Use @FreeLawProject as managing account.
+    - Go to **Settings > Privacy and safety**:
+        - Disable direct messages (folks can use other channels to reach us)
+        - Disable discoverability
+    - Disable email notifications (**Settings > Notifications > Preferences > Email notifications**)
 
 1. Set up the Mastodon profile and settings:
     - Do obvious things
