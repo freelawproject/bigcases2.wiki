@@ -93,8 +93,18 @@ To make a new Little Cases bot:
             - Copy the code and paste it in the command line.
             - Use the information provided by the script to create the new Threads channel.
 
+1. Test that bots are working correctly by adding yourself as curator, and add a case that is **not currently being followed by other bots** (see [related issue][bug-report]).
+    - [This old docket][test-case-docket] is probably a safe bet.
+    - Make sure to **clean up**:
+        - [Delete the subscription][subscription-admin] from our DB before launching the bot!
+        - Delete all the created posts in each social media account.
+
 1. Have curators [create accounts in bots.law](https://bots.law/register/). Once this is done, add them to the channels as a curator, and make sure the channels are enabled.
 
 [one-time]: https://github.com/freelawproject/bigcases2/wiki/One%E2%80%90Time-Setup-to-enable-Threads
 [threads-account]: https://www.threads.net/settings/account
 [meta-console]: https://developers.facebook.com/apps
+[bug-report]: https://github.com/freelawproject/bigcases2/issues/422
+[test-case-docket]: https://www.courtlistener.com/docket/60109082/test-case/
+[subscription-admin]: https://bots.law/admin/subscription/subscription/
+
